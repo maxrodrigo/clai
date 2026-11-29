@@ -1,5 +1,7 @@
 # clai
 
+> **Unmaintained.** This repository is archived and gets no updates or fixes. v0.3.0 is the last release.
+
 `stdin` → LLM → `stdout`.
 
 `clai` turns a language model into a regular shell command. It reads input (stdin), does what the prompt says, prints the result (stdout). Everything else (`grep`, `jq`, `git`, `cat`, `pbpaste`, `xclip`) works with it the way it always has.
